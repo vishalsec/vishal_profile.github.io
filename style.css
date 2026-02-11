@@ -1,0 +1,196 @@
+body {
+  background: #181f2b;
+  color: #fff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  background: #12161e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7em 2em;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px #00000077;
+}
+
+nav .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #0ff0fc;
+  cursor: default;
+}
+
+nav ul {
+  display: flex;
+  gap: 2em;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+nav a:hover,
+nav a.active {
+  color: #0ff0fc;
+  text-shadow: 0 0 5px #0ff0fc;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(100deg, #181f2b 70%, #0ff0fc30 100%);
+  padding: 4em 1em 1em 1em;
+  position: relative;
+}
+
+header h1 {
+  font-size: 3em;
+  margin: 0;
+  color: #0ff0fc;
+  text-shadow: 0 0 15px #007080cc;
+}
+
+header .subtitle {
+  font-size: 1.5em;
+  margin-top: 0.6em;
+  color: #6ae1fc;
+}
+
+header .pulse {
+  width: 160px;
+  height: 160px;
+  margin: 2em auto;
+  border: 2px solid #0ff0fc;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #1defff77;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  animation: pulse 3s infinite;
+  background: #181f2b;
+  position: relative;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  border: 3px solid #161c2b;
+  box-shadow: 0 0 15px #00e8fa60;
+  background: #181f2b;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 25px 4px #0ff0fcbb;
+  }
+  50% {
+    box-shadow: 0 0 50px 13px #0ff0fc;
+  }
+}
+
+main {
+  flex-grow: 1;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1em;
+}
+
+.content-section {
+  background: #242c3d;
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 0 18px 1px #0f1a354d;
+  margin-bottom: 3rem;
+  display: none;
+}
+
+.content-section.active {
+  display: block;
+}
+
+h2 {
+  color: #0ff0fc;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #0ff0fc44;
+  padding-bottom: 6px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.skills, section ul {
+  padding-left: 1.3em;
+}
+
+.Tools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
+  padding-left: 0;
+  list-style: none;
+}
+
+.Tools-grid li {
+  background: #0ff0fc22;
+  border-left: 5px solid #0ff0fc;
+  padding: 1em 1.2em;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.portfolio-list, section ul {
+  padding-left: 1.3em;
+}
+
+.job h3 {
+  margin-bottom: 0.3em;
+  color: #82e0ff;
+}
+
+.cert-list a {
+  text-decoration: none;
+  color: inherit;
+}
+
+footer {
+  background: #11151e;
+  color: #5cb7e5;
+  text-align: center;
+  padding: 1.5em 0;
+  font-weight: 600;
+  font-size: 1em;
+  margin-top: auto;
+}
+
+a {
+  color: #0ff0fc;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive nav */
+@media (max-width: 720px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2em;
+  }
+}
